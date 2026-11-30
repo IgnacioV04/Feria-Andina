@@ -7,9 +7,9 @@
 ## Comparación
 | Criterio | Herramienta A | Herramienta B |
 |---|---|---|
-| Tiempo hasta una versión aceptable | 8min | 10min |
+| Tiempo hasta una versión aceptable | 29seg | 35seg |
 | Correcciones necesarias | carpeta de creación | carpeta de creación |
-| Tests (¿pasan? ¿cubren casos borde?) | si | no se pudo comprobar |
+| Tests (¿pasan? ¿cubren casos borde?) | si pasan, no se cubren casos bordes aún | no se pudo comprobar |
 | Fidelidad a AGENTS.md | muy buena | buena |
 
 ## Qué acepté, qué corregí y por qué
